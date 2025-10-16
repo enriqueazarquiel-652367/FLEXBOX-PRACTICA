@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+}
+
+.header {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  background-color: #ccc;
+  justify-content: space-around;
+}
+
+.nav a {
+  background-color: #ccc;
+  color: #333;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 12px;
+  border: 1px solid #ffffff;
+}

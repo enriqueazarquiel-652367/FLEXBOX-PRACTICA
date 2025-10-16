@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Formulario Flexbox</title>
+<link rel="stylesheet" href="08_styles.css" />
+</head>
+<body>
+
+<form class="formulario">
+  <div class="fila">
+    <label for="firstName">FIRST NAME</label>
+    <input id="firstName" type="text" placeholder="Enter your first name here" />
+  </div>
+
+  <div class="fila">
+    <label for="lastName">LAST NAME</label>
+    <input id="lastName" type="text" placeholder="Enter your last name here" />
+  </div>
+
+  <div class="fila">
+    <label for="email">EMAIL</label>
+    <input id="email" type="email" placeholder="Enter your email here" />
+  </div>
+
+  <div class="fila">
+    <label for="phone">PHONE</label>
+    <input id="phone" type="tel" placeholder="Enter your phone here" />
+  </div>
+
+  <div class="fila">
+    <label for="message">MESSAGE</label>
+    <textarea id="message" placeholder="Enter your message here"></textarea>
+  </div>
+
+  <div class="fila edad">
+    <label>AGE</label>
+    <div class="checkboxes">
+      <label><input type="checkbox" name="age" value="20-29" /> 20-29</label>
+      <label><input type="checkbox" name="age" value="30-39" /> 30-39</label>
+      <label><input type="checkbox" name="age" value="40-49" /> 40-49</label>
+      <label><input type="checkbox" name="age" value="50-59" /> 50-59</label>
+      <label><input type="checkbox" name="age" value=">60" /> &gt;60</label>
+    </div>
+  </div>
+</form>
+
+</body>
+</html>

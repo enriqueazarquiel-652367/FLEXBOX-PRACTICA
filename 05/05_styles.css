@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 10px 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.catalogo {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 15px;
+  flex-wrap: nowrap; /* cambia a wrap si quieres que bajen en pantallas pequeñas */
+  padding: 20px;
+}
+
+.item {
+  display: flex;
+  flex-direction: row;
+  border: 1px solid black;
+  width: 350px;
+  background: white;
+}
+
+.item img {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+  border-right: 1px solid black;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px;
+  flex: 1;
+}
+
+.info h2 {
+  background: #ccc;
+  text-align: center;
+  font-size: 18px;
+  margin: 0 0 10px;
+  padding: 5px 0;
+}
+
+.info p {
+  font-size: 13px;
+  text-align: justify;
+  margin: 0;
+}
